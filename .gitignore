@@ -1,0 +1,27 @@
+# Build outputs
+*.algo
+bin/
+obj/
+*.user
+
+# Environment and secrets
+.env
+*.env
+secrets.*
+*.key
+*.pem
+
+# Logs
+*.log
+*.csv
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vs/
+.vscode/
+*.suo
+*.sln.docstates
